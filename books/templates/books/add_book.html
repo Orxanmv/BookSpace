@@ -1,0 +1,43 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Book - BookSpace</title>
+
+    <link rel="stylesheet" href="{% static 'books/style.css' %}">
+</head>
+
+<body>
+
+    <header>
+        <h1>📚 BookSpace</h1>
+    </header>
+
+    <div class="container">
+
+        <h2>Add a New Book</h2>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            {{ form.as_p }}
+
+            <button type="submit">
+                Add Book
+            </button>
+        </form>
+
+        <br>
+
+        <a href="{% url 'book_list' %}">
+            ← Back to Books
+        </a>
+
+    </div>
+
+</body>
+</html>

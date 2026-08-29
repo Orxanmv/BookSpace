@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login - BookSpace</title>
+</head>
+
+<body>
+
+    <h1>📚 BookSpace</h1>
+
+    <h2>Login</h2>
+
+    {% if error %}
+        <p>{{ error }}</p>
+    {% endif %}
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        <label>Username:</label>
+        <input type="text" name="username" required>
+
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password" required>
+
+        <br><br>
+
+        <button type="submit">
+            Login
+        </button>
+
+    </form>
+
+    <p>
+        Hesabın yoxdur?
+        <a href="{% url 'register' %}">Qeydiyyatdan keç</a>
+    </p>
+
+</body>
+
+</html>
