@@ -64,7 +64,7 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
-ROOT_URLCONF = 'BookSpace.urls'
+
 
 TEMPLATES = [
     {
@@ -82,7 +82,7 @@ TEMPLATES = [
 ]
 
 WSGI_APPLICATION = 'BookSpace.wsgi.application'
-
+ROOT_URLCONF = 'BookSpace.urls'
 
 # Database
 # https://docs.djangoproject.com/en/6.0/ref/settings/#databases
